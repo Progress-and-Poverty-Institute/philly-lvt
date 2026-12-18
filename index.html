@@ -137,6 +137,7 @@ figure.chart figcaption{font-size:12px;letter-spacing:.06em;text-transform:upper
 
 .map{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:start}
 .map img{width:100%;height:auto;display:block;background:#F8F8F8}
+.district-map{margin:0}.district-map img{width:100%;max-width:440px;height:auto;display:block;background:#F8F8F8}
 @media (max-width:560px){.map{grid-template-columns:1fr}.map img{max-width:200px}}
 
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -224,6 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
     <ul>
       <li><a href="#two-rates">Two rates</a></li>
       <li><a href="#neighborhoods">Neighborhoods</a></li>
+      <li><a href="#districts">Council districts</a></li>
       <li><a href="#idle-land">Idle land</a></li>
       <li><a href="#getting-there">Getting there</a></li>
       <li><a href="#pennsylvania">Pennsylvania</a></li>
@@ -285,6 +287,37 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
   <div class="prose">
     <p class="note">Change in homes' total tax bill, by fifths of Philadelphia neighborhoods (census block groups, cut so each fifth holds a fifth of the city's homes). Neighborhood income and race come from the Census Bureau's American Community Survey.<sup class="ref"><a href="#src-6" id="ref-acs-6">6</a></sup> The poorest fifth are block groups with a median household income under $39,767, the richest over $97,031; the whitest fifth are under 28% non-white, the most non-white over 97%. These are neighborhood averages, not households. Both charts share one scale.</p>
     <p class="note"><strong>The FHFA column</strong> reruns the model with an independent federal estimate of land values: the Federal Housing Finance Agency's land share for each census tract, applied to the single-family houses it covers (96% of them). Condominium units keep the main model's land, because FHFA's shares come from appraisals of houses.<sup class="ref"><a href="#src-7" id="ref-fhfa-7">7</a></sup> It points the same way. The gap between the poorest and richest fifths is about two-thirds as wide as in the main model. On OPA's current land values, the pattern does not hold: homes pay less most often in the richest and whitest fifths, 63% against 35% in the poorest, though every fifth's total falls by a similar share.<sup class="ref"><a href="#src-1" id="ref-numbers-1">1</a></sup></p>
+  </div>
+</section>
+
+<section id="districts">
+  <h2>Most homesteads pay less in every Council district</h2>
+  <div class="two">
+    <figure class="district-map">
+      <img src="img/council-districts.png" alt="Map of Philadelphia's ten City Council districts, each shaded by the median homestead's yearly saving, from $209 to $1,067. The median homestead saves in every district." width="780" height="832">
+      <figcaption class="note">Median yearly saving of homes with a Homestead Exemption, by City Council district (2022 map).</figcaption>
+    </figure>
+    <div class="prose">
+      <p>In every Council district most homes with a Homestead Exemption pay less, and the median one saves between $209 and $1,067 a year. Counting all homes, owned and rented, most pay less in nine of the ten districts.<sup class="ref"><a href="#src-1" id="ref-numbers-1">1</a></sup></p>
+      <p class="note">The exception is District 1, where 42% of homes pay less, a figure close enough to half that errors in the land values could tip it.<sup class="ref"><a href="#src-1" id="ref-numbers-1">1</a></sup></p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th scope="col">District</th><th scope="col">Homes paying less</th><th scope="col">Homesteads paying less</th><th scope="col">Median homestead saving</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td class="more">42%</td><td>60%</td><td class="less">$293</td></tr>
+            <tr><th scope="row">2</th><td class="less">53%</td><td>69%</td><td class="less">$323</td></tr>
+            <tr><th scope="row">3</th><td class="less">65%</td><td>87%</td><td class="less">$403</td></tr>
+            <tr><th scope="row">4</th><td class="less">69%</td><td>75%</td><td class="less">$553</td></tr>
+            <tr><th scope="row">5</th><td class="less">52%</td><td>62%</td><td class="less">$209</td></tr>
+            <tr><th scope="row">6</th><td class="less">89%</td><td>96%</td><td class="less">$1,067</td></tr>
+            <tr><th scope="row">7</th><td class="less">87%</td><td>96%</td><td class="less">$650</td></tr>
+            <tr><th scope="row">8</th><td class="less">86%</td><td>90%</td><td class="less">$755</td></tr>
+            <tr><th scope="row">9</th><td class="less">95%</td><td>98%</td><td class="less">$994</td></tr>
+            <tr><th scope="row">10</th><td class="less">75%</td><td>79%</td><td class="less">$912</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
   </div>
 </section>
 
