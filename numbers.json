@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-18",
   "source": "philly_land_tax_research scripts/philadelphia_council_one_pager.py",
   "model": {
     "tax_year": 2026,
@@ -400,21 +400,53 @@
     "basis": {
       "supply": "C:\\projects\\philly-lvt-housing-starts-forecast\\out\\reports\\zoning_reforms.json",
       "supply_run": {
-        "date": "2026-12-03",
-        "commit": "f161828",
+        "date": "2026-12-18",
+        "commit": "42fb5ca",
         "uncommitted_changes": true,
         "discount_rate": 0.07,
-        "price_dispersion": 0.67766,
+        "price_dispersion": 0.666812,
         "response_rates": {
           "new_construction": {
-            "small": 2.612348,
-            "mid": 3.122646,
-            "large": 0.01507
+            "small": 2.769103,
+            "mid": 2.724186,
+            "large": {
+              "high": 0.903806,
+              "low": 0.041273,
+              "mid": 0.041273,
+              "rsa5_low": 0.041273,
+              "rsa5_mid": 0.041273,
+              "rsa5_high": 0.041273
+            }
           },
           "redevelopment": {
-            "small": 0.033314,
-            "mid": 0.063425,
-            "large": 0.002186
+            "small": 0.030426,
+            "mid": 0.035096,
+            "large": {
+              "high": 0.010861,
+              "low": 0.001352,
+              "mid": 0.001352,
+              "rsa5_low": 0.001352,
+              "rsa5_mid": 0.001352,
+              "rsa5_high": 0.001352
+            }
+          }
+        },
+        "overrides": {
+          "asbuilt": {
+            "enabled": true,
+            "apply": "all",
+            "table": "C:/projects/philly-buildout-timelapse/data/raw/parcel_asbuilt.parquet",
+            "timelapse_config": "C:/projects/philly-buildout-timelapse/pipeline/config.py",
+            "min_livable_sqft": 450
+          },
+          "parking": {
+            "enabled": true,
+            "apply": "all",
+            "table": "C:/projects/philly-buildout-timelapse/data/raw/parking_parcels.parquet",
+            "key_col": "parcel_number",
+            "share_col": "parking_share",
+            "min_parking_share": 0.6,
+            "max_roof_share": 0.05
           }
         }
       },
@@ -439,22 +471,22 @@
     "homes": {
       "horizon_years": 20,
       "replace": {
-        "net_units": 10957.330076602135,
+        "net_units": 9926.612287866266,
         "range": [
-          5670.3700407287315,
-          20510.80405872276
+          5152.884635280978,
+          18467.918109721366
         ],
-        "opa_rule_net_units": 7708.292403546954
+        "opa_rule_net_units": 6497.584309012247
       },
       "keep_abatement": {
-        "net_units": 12416.59788296913,
+        "net_units": 11255.490850796577,
         "range": [
-          7020.807479882293,
-          22003.187374634243
+          6391.728904610904,
+          19812.556110593494
         ],
-        "opa_rule_net_units": 9173.58244735816
+        "opa_rule_net_units": 7810.285757413085
       },
-      "baseline_annual_net_units": 2693.390090593709,
+      "baseline_annual_net_units": 2700.8676388960553,
       "calibration_years": [
         2023,
         2025
