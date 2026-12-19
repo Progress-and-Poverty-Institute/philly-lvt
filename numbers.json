@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "source": "philly_land_tax_research scripts/philadelphia_council_one_pager.py",
   "model": {
     "tax_year": 2026,
@@ -400,34 +400,34 @@
     "basis": {
       "supply": "C:\\projects\\philly-lvt-housing-starts-forecast\\out\\reports\\zoning_reforms.json",
       "supply_run": {
-        "date": "2026-12-18",
-        "commit": "42fb5ca",
+        "date": "2026-12-19",
+        "commit": "5c4f26d",
         "uncommitted_changes": true,
         "discount_rate": 0.07,
-        "price_dispersion": 0.666812,
+        "price_dispersion": 0.669413,
         "response_rates": {
           "new_construction": {
-            "small": 2.769103,
-            "mid": 2.724186,
+            "small": 4.021621,
+            "mid": 4.25978,
             "large": {
-              "high": 0.903806,
-              "low": 0.041273,
-              "mid": 0.041273,
-              "rsa5_low": 0.041273,
-              "rsa5_mid": 0.041273,
-              "rsa5_high": 0.041273
+              "high": 2.649994,
+              "low": 0.149862,
+              "mid": 0.149862,
+              "rsa5_low": 0.149862,
+              "rsa5_mid": 0.149862,
+              "rsa5_high": 0.149862
             }
           },
           "redevelopment": {
-            "small": 0.030426,
-            "mid": 0.035096,
+            "small": 0.030515,
+            "mid": 0.03436,
             "large": {
-              "high": 0.010861,
-              "low": 0.001352,
-              "mid": 0.001352,
-              "rsa5_low": 0.001352,
-              "rsa5_mid": 0.001352,
-              "rsa5_high": 0.001352
+              "high": 0.011203,
+              "low": 0.001219,
+              "mid": 0.001219,
+              "rsa5_low": 0.001219,
+              "rsa5_mid": 0.001219,
+              "rsa5_high": 0.001219
             }
           }
         },
@@ -435,18 +435,22 @@
           "asbuilt": {
             "enabled": true,
             "apply": "all",
-            "table": "C:/projects/philly-buildout-timelapse/data/raw/parcel_asbuilt.parquet",
-            "timelapse_config": "C:/projects/philly-buildout-timelapse/pipeline/config.py",
+            "table": "/home/druss/longjob/forecast/ext/philly-buildout-timelapse/data/raw/parcel_asbuilt.parquet",
+            "timelapse_config": "/home/druss/longjob/forecast/ext/philly-buildout-timelapse/pipeline/config.py",
             "min_livable_sqft": 450
           },
           "parking": {
             "enabled": true,
             "apply": "all",
-            "table": "C:/projects/philly-buildout-timelapse/data/raw/parking_parcels.parquet",
+            "table": "/home/druss/longjob/forecast/ext/philly-buildout-timelapse/data/raw/parking_parcels.parquet",
             "key_col": "parcel_number",
             "share_col": "parking_share",
             "min_parking_share": 0.6,
             "max_roof_share": 0.05
+          },
+          "roll_building": {
+            "enabled": true,
+            "min_building_share": 0.5
           }
         }
       },
@@ -471,22 +475,22 @@
     "homes": {
       "horizon_years": 20,
       "replace": {
-        "net_units": 9926.612287866266,
+        "net_units": 9726.221268870739,
         "range": [
-          5152.884635280978,
-          18467.918109721366
+          5045.0419875128355,
+          18084.868386214614
         ],
-        "opa_rule_net_units": 6497.584309012247
+        "opa_rule_net_units": 7332.997108841904
       },
       "keep_abatement": {
-        "net_units": 11255.490850796577,
+        "net_units": 11011.125485205666,
         "range": [
-          6391.728904610904,
-          19812.556110593494
+          6245.768472165286,
+          19379.617174734325
         ],
-        "opa_rule_net_units": 7810.285757413085
+        "opa_rule_net_units": 8631.043647674767
       },
-      "baseline_annual_net_units": 2700.8676388960553,
+      "baseline_annual_net_units": 2703.7333546629043,
       "calibration_years": [
         2023,
         2025
